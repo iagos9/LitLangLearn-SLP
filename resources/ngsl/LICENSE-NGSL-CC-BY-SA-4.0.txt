@@ -1,0 +1,37 @@
+New General Service List (NGSL) Version 1.2 — License and Attribution Notice
+=============================================================================
+
+Downloaded files in this directory (unmodified copies retrieved 2026-11-30 UTC):
+- NGSL_12_stats.csv
+  Source: https://www.newgeneralservicelist.com/s/NGSL_12_stats.csv
+  SHA-256: 2098bab8955a120a9766c6282a51d7d578c6cb0a7d946600d2ffb73ba25a0b44
+- NGSL_12_lemmatized_for_research.csv
+  Source: https://www.newgeneralservicelist.com/s/NGSL_12_lemmatized_for_research.csv
+  SHA-256: d814f2a0a3c61479a2c5ad037661719a0cc6e7dbcde31f181b54f12d0f1e11a4
+- NGSL_12_alphabetized_description.txt
+  Source: https://www.newgeneralservicelist.com/s/NGSL_12_alphabetized_description.txt
+  SHA-256: 8056a5252576ddc5a3c2e96b1422eb2bc7991bdc527ecb2e00181fadff51d9dc
+- SUP_lemmatized.csv (NGSL Supplementary Words: 52 unranked days/months/numerals)
+  Source: https://www.newgeneralservicelist.com/s/SUP_lemmatized.csv
+  SHA-256: 7bb4c76cbe43ae87240be4ac7ada370b9e1a0d9d631d8c4430138646965d03f6
+
+Attribution (as specified on https://www.newgeneralservicelist.com/new-general-service-list):
+  New General Service List by Browne, C., Culligan, B., and Phillips, J. is licensed
+  under a Creative Commons Attribution-ShareAlike 4.0 International License.
+
+Official citation format listed on the NGSL site:
+  Browne, C., Culligan, B. (2013). The New General Service List.
+  Retrieved from https://www.newgeneralservicelist.com.
+  (NGSL 1.2 released April 2023; creators listed in license notice: Browne, C.,
+  Culligan, B., and Phillips, J.)
+
+License URL:
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+Key CC BY-SA 4.0 obligations:
+1. Attribution: Give appropriate credit to Browne, C., Culligan, B., and Phillips, J.,
+   link to https://creativecommons.org/licenses/by-sa/4.0/, and indicate if changes
+   were made.
+2. ShareAlike: If you remix, transform, or build upon the NGSL data files themselves,
+   you must distribute your adapted material under CC BY-SA 4.0.
+3. No changes were made to the four downloaded files stored in this directory.

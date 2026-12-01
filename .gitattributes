@@ -1,0 +1,2 @@
+# Resource manifests bind exact downloaded bytes, including original line endings.
+resources/ngsl/* -text

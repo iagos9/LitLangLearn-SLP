@@ -1,0 +1,45 @@
+{
+  "resource": "New General Service List (NGSL) Version 1.2",
+  "release_date": "2023-04",
+  "authors": [
+    "Charles Browne",
+    "Brent Culligan",
+    "Joseph Phillips"
+  ],
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_page": "https://www.newgeneralservicelist.com/new-general-service-list",
+  "modified": false,
+  "share_alike_boundary": "Files are stored unmodified as read-only lexical lookup inputs with attribution. Never copy NGSL definitions or adapted word lists into LitLangLearn app story bundles.",
+  "files": [
+    {
+      "filename": "NGSL_12_stats.csv",
+      "url": "https://www.newgeneralservicelist.com/s/NGSL_12_stats.csv",
+      "sha256": "2098bab8955a120a9766c6282a51d7d578c6cb0a7d946600d2ffb73ba25a0b44",
+      "rows": 2809
+    },
+    {
+      "filename": "NGSL_12_lemmatized_for_research.csv",
+      "url": "https://www.newgeneralservicelist.com/s/NGSL_12_lemmatized_for_research.csv",
+      "sha256": "d814f2a0a3c61479a2c5ad037661719a0cc6e7dbcde31f181b54f12d0f1e11a4",
+      "headwords": 2809,
+      "unique_forms": 10121
+    },
+    {
+      "filename": "NGSL_12_alphabetized_description.txt",
+      "url": "https://www.newgeneralservicelist.com/s/NGSL_12_alphabetized_description.txt",
+      "sha256": "8056a5252576ddc5a3c2e96b1422eb2bc7991bdc527ecb2e00181fadff51d9dc"
+    },
+    {
+      "filename": "SUP_lemmatized.csv",
+      "url": "https://www.newgeneralservicelist.com/s/SUP_lemmatized.csv",
+      "sha256": "7bb4c76cbe43ae87240be4ac7ada370b9e1a0d9d631d8c4430138646965d03f6",
+      "headwords": 52,
+      "unique_forms": 181
+    },
+    {
+      "filename": "LICENSE-NGSL-CC-BY-SA-4.0.txt",
+      "sha256": "6792d9b5a836e5e3b56aacf51a0e24bdb650c52d38356f98a9af7dafead9d97f"
+    }
+  ]
+}

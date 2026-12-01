@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.venv/
+.venv*/
+.pytest_cache/
+*.tmp
+
+# Local credentials and accidental private-output folders (real runs live outside Git).
+.env
+.env.*
+!.env.example
+/private/
+/private-run/
+/submission/
+/runs/
+/exports/
+/review-packets/
+/Unit3_Private/
+/Unit3_Submission/
